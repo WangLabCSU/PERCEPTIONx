@@ -2,6 +2,15 @@
 
 ## New features
 
+- `prepare_bulk_data()` / `predict_bulk()` adapt bulk RNA-seq and microarray
+  cohorts to the existing rank-normalised model input. One sample is one
+  prediction unit; duplicate genes are collapsed, optional log transformation
+  is applied, and each sample is rank-normalised before prediction.
+- `prepare_spatial_data()` / `predict_spatial()` adapt spatial transcriptomics
+  data. Spots can be predicted directly (spot-level map) or merged into
+  k-means/grid regions before prediction (recommended for sample-level calls).
+  Optional per-spot tumour-content scores filter low-content spots and weight
+  the region aggregation.
 - `read_10x()` reads a CellRanger output folder, a `.h5` file, or the three
   files passed explicitly, and returns the sparse genes x cells matrix that
   `preprocess_sc()` expects. The Shiny upload path now calls this function, so

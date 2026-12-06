@@ -56,6 +56,13 @@ reference:
       - predict_drugs
       - combine_drugs
       - predict_patients
+  - title: Modality Extensions
+    desc: Apply the same models to bulk and spatial transcriptomics.
+    contents:
+      - prepare_bulk_data
+      - predict_bulk
+      - prepare_spatial_data
+      - predict_spatial
   - title: Evaluation
     contents:
       - compare_performance
