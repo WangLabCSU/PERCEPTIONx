@@ -371,9 +371,13 @@ perception_depmap_drugs <- c(
   "ZM-447439"                                        , "zolantidine"                           , "zolmitriptan"                     , "ZSTK-474"
 )
 
-#' FDA-approved cancer drugs (Table S2 of Sinha et al., Nat Cancer 2024).
-#' 142 compounds, all of them present in perception_depmap_drugs; the 44
-#' pre-trained models (perception_all_drugs) are a subset of this list.
+#' FDA-approved cancer drugs (Table S2 of Sinha et al., Nat Cancer 2024),
+#' supplemented with four verified FDA-approved small molecules that were
+#' missing from the curated list (encorafenib, fruquintinib, pemetrexed,
+#' trifluridine). Small-molecule only; biologics (antibodies, ADCs,
+#' checkpoint inhibitors) are not covered because PRISM does not screen them.
+#' 146 compounds, all present in perception_depmap_drugs; the 44 pre-trained
+#' models (perception_all_drugs) are a subset of this list.
 #' @export
 # fmt:table
 perception_fda_approved_drugs <- c(
@@ -412,5 +416,6 @@ perception_fda_approved_drugs <- c(
   "toremifene"       , "trametinib"          , "ubenimex"              , "valrubicin"             ,
   "vandetanib"       , "vemurafenib"         , "venetoclax"            , "vinblastine"            ,
   "vincristine"      , "vindesine"           , "vinflunine"            , "vinorelbine"            ,
-  "vismodegib"       , "vorinostat"
+  "vismodegib"       , "vorinostat"          ,
+  "encorafenib"      , "fruquintinib"        , "pemetrexed"            , "trifluridine"
 )
