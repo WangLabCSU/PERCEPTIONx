@@ -34,6 +34,31 @@ prepare_data(
   layer = NULL,
   clone_col = NULL
 )
+
+prepare_sc(
+  method = c("umap", "tsne"),
+  expression_matrix = NULL,
+  patient_mapping = NULL,
+  cell_col = "cell_id",
+  patient_col = "patient_id",
+  parse_patient = FALSE,
+  patient_sep = "_",
+  patient_pos = 1L,
+  genes_to_use = NULL,
+  seurat_resolution = 0.8,
+  seurat_dims = 10L,
+  seurat_nfeatures = 2000L,
+  seurat_min_cells = 3L,
+  seurat_min_features = 200L,
+  seurat_seed = 42L,
+  skip_clustering = FALSE,
+  progress_cb = NULL,
+  data = NULL,
+  clone_labels = NULL,
+  assay = NULL,
+  layer = NULL,
+  clone_col = NULL
+)
 ```
 
 ## Arguments

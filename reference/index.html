@@ -118,7 +118,7 @@
 
         <dt>
 
-          <code><a href="prepare_data.html">prepare_data()</a></code>
+          <code><a href="prepare_data.html">prepare_data()</a></code> <code><a href="prepare_data.html">prepare_sc()</a></code>
 
         </dt>
         <dd>Prepare patient data for PERCEPTIONx prediction</dd>
@@ -168,6 +168,43 @@
 
         </dt>
         <dd>Predict drug response at patient level</dd>
+      </dl></div><div class="section level2">
+      <h2 id="modality-extensions">Modality Extensions<a class="anchor" aria-label="anchor" href="#modality-extensions"></a></h2>
+
+      <div class="section-desc"><p>Apply the same models to bulk and spatial transcriptomics.</p></div>
+
+      <dl></dl></div><div class="section level2">
+
+
+
+
+      <dl><dt>
+
+          <code><a href="prepare_bulk.html">prepare_bulk()</a></code>
+
+        </dt>
+        <dd>Prepare bulk expression for PERCEPTIONx prediction</dd>
+
+        <dt>
+
+          <code><a href="predict_bulk.html">predict_bulk()</a></code>
+
+        </dt>
+        <dd>Predict drug response for bulk samples</dd>
+
+        <dt>
+
+          <code><a href="prepare_spatial.html">prepare_spatial()</a></code>
+
+        </dt>
+        <dd>Prepare spatial transcriptomics data for PERCEPTIONx prediction</dd>
+
+        <dt>
+
+          <code><a href="predict_spatial.html">predict_spatial()</a></code>
+
+        </dt>
+        <dd>Predict drug response for spatial data</dd>
       </dl></div><div class="section level2">
       <h2 id="evaluation">Evaluation<a class="anchor" aria-label="anchor" href="#evaluation"></a></h2>
 
@@ -464,7 +501,7 @@
           <code><a href="perception_fda_approved_drugs.html">perception_fda_approved_drugs</a></code>
 
         </dt>
-        <dd>FDA-approved cancer drugs (Table S2 of Sinha et al., Nat Cancer 2024). 142 compounds, all of them present in perception_depmap_drugs; the 44 pre-trained models (perception_all_drugs) are a subset of this list.</dd>
+        <dd>FDA-approved cancer drugs (Table S2 of Sinha et al., Nat Cancer 2024), supplemented with four verified FDA-approved small molecules that were missing from the curated list (encorafenib, fruquintinib, pemetrexed, trifluridine). Small-molecule only; biologics (antibodies, ADCs, checkpoint inhibitors) are not covered because PRISM does not screen them. 146 compounds, all present in perception_depmap_drugs; the 44 pre-trained models (perception_all_drugs) are a subset of this list.</dd>
 
         <dt>
 

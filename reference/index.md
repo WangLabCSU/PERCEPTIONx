@@ -26,6 +26,7 @@ Download and load DepMap reference data and pre-trained models.
 - [`preprocess_sc()`](https://wanglabcsu.github.io/PERCEPTIONx/reference/preprocess_sc.md)
   : Preprocess raw single-cell data into clone labels
 - [`prepare_data()`](https://wanglabcsu.github.io/PERCEPTIONx/reference/prepare_data.md)
+  [`prepare_sc()`](https://wanglabcsu.github.io/PERCEPTIONx/reference/prepare_data.md)
   : Prepare patient data for PERCEPTIONx prediction
 
 ## Model Training
@@ -41,6 +42,19 @@ Download and load DepMap reference data and pre-trained models.
   : Combine multi-drug predictions into a single combination score
 - [`predict_patients()`](https://wanglabcsu.github.io/PERCEPTIONx/reference/predict_patients.md)
   : Predict drug response at patient level
+
+## Modality Extensions
+
+Apply the same models to bulk and spatial transcriptomics.
+
+- [`prepare_bulk()`](https://wanglabcsu.github.io/PERCEPTIONx/reference/prepare_bulk.md)
+  : Prepare bulk expression for PERCEPTIONx prediction
+- [`predict_bulk()`](https://wanglabcsu.github.io/PERCEPTIONx/reference/predict_bulk.md)
+  : Predict drug response for bulk samples
+- [`prepare_spatial()`](https://wanglabcsu.github.io/PERCEPTIONx/reference/prepare_spatial.md)
+  : Prepare spatial transcriptomics data for PERCEPTIONx prediction
+- [`predict_spatial()`](https://wanglabcsu.github.io/PERCEPTIONx/reference/predict_spatial.md)
+  : Predict drug response for spatial data
 
 ## Evaluation
 
@@ -135,7 +149,11 @@ prepare_data(). Most users only need the main entry points above.
   once DepMap is loaded.
 - [`perception_fda_approved_drugs`](https://wanglabcsu.github.io/PERCEPTIONx/reference/perception_fda_approved_drugs.md)
   : FDA-approved cancer drugs (Table S2 of Sinha et al., Nat Cancer
-  2024). 142 compounds, all of them present in perception_depmap_drugs;
+  2024), supplemented with four verified FDA-approved small molecules
+  that were missing from the curated list (encorafenib, fruquintinib,
+  pemetrexed, trifluridine). Small-molecule only; biologics (antibodies,
+  ADCs, checkpoint inhibitors) are not covered because PRISM does not
+  screen them. 146 compounds, all present in perception_depmap_drugs;
   the 44 pre-trained models (perception_all_drugs) are a subset of this
   list.
 - [`perception_all_drugs`](https://wanglabcsu.github.io/PERCEPTIONx/reference/perception_all_drugs.md)

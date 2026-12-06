@@ -58,10 +58,14 @@
 <url><loc>https://wanglabcsu.github.io/PERCEPTIONx/reference/plot_seurat_clustering.html</loc></url>
 <url><loc>https://wanglabcsu.github.io/PERCEPTIONx/reference/plot_tsne_biomarker_viability.html</loc></url>
 <url><loc>https://wanglabcsu.github.io/PERCEPTIONx/reference/plot_tsne_response.html</loc></url>
+<url><loc>https://wanglabcsu.github.io/PERCEPTIONx/reference/predict_bulk.html</loc></url>
 <url><loc>https://wanglabcsu.github.io/PERCEPTIONx/reference/predict_drugs.html</loc></url>
 <url><loc>https://wanglabcsu.github.io/PERCEPTIONx/reference/predict_patients.html</loc></url>
 <url><loc>https://wanglabcsu.github.io/PERCEPTIONx/reference/predict_perception.html</loc></url>
+<url><loc>https://wanglabcsu.github.io/PERCEPTIONx/reference/predict_spatial.html</loc></url>
+<url><loc>https://wanglabcsu.github.io/PERCEPTIONx/reference/prepare_bulk.html</loc></url>
 <url><loc>https://wanglabcsu.github.io/PERCEPTIONx/reference/prepare_data.html</loc></url>
+<url><loc>https://wanglabcsu.github.io/PERCEPTIONx/reference/prepare_spatial.html</loc></url>
 <url><loc>https://wanglabcsu.github.io/PERCEPTIONx/reference/preprocess_sc.html</loc></url>
 <url><loc>https://wanglabcsu.github.io/PERCEPTIONx/reference/range01.html</loc></url>
 <url><loc>https://wanglabcsu.github.io/PERCEPTIONx/reference/rank_normalization_mat.html</loc></url>

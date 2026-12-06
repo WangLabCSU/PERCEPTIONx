@@ -4,6 +4,28 @@
 
 ### New features
 
+- [`prepare_bulk()`](https://wanglabcsu.github.io/PERCEPTIONx/reference/prepare_bulk.md)
+  /
+  [`predict_bulk()`](https://wanglabcsu.github.io/PERCEPTIONx/reference/predict_bulk.md)
+  adapt bulk RNA-seq and microarray cohorts to the existing
+  rank-normalised model input. One sample is one prediction unit;
+  duplicate genes are collapsed, optional log transformation is applied,
+  and each sample is rank-normalised before prediction.
+- [`prepare_spatial()`](https://wanglabcsu.github.io/PERCEPTIONx/reference/prepare_spatial.md)
+  /
+  [`predict_spatial()`](https://wanglabcsu.github.io/PERCEPTIONx/reference/predict_spatial.md)
+  adapt spatial transcriptomics data. Spots can be predicted directly
+  (spot-level map) or merged into k-means/grid regions before prediction
+  (recommended for sample-level calls). Optional per-spot tumour-content
+  scores filter low-content spots and weight the region aggregation.
+- The preparation functions now follow one naming family:
+  [`prepare_sc()`](https://wanglabcsu.github.io/PERCEPTIONx/reference/prepare_data.md),
+  [`prepare_bulk()`](https://wanglabcsu.github.io/PERCEPTIONx/reference/prepare_bulk.md)
+  and
+  [`prepare_spatial()`](https://wanglabcsu.github.io/PERCEPTIONx/reference/prepare_spatial.md).
+  [`prepare_sc()`](https://wanglabcsu.github.io/PERCEPTIONx/reference/prepare_data.md)
+  is an explicit alias for the existing
+  [`prepare_data()`](https://wanglabcsu.github.io/PERCEPTIONx/reference/prepare_data.md).
 - [`read_10x()`](https://wanglabcsu.github.io/PERCEPTIONx/reference/read_10x.md)
   reads a CellRanger output folder, a `.h5` file, or the three files
   passed explicitly, and returns the sparse genes x cells matrix that
