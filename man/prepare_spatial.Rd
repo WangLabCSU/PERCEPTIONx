@@ -2,7 +2,6 @@
 % Please edit documentation in R/spatial.R
 \name{prepare_spatial}
 \alias{prepare_spatial}
-\alias{prepare_spatial_data}
 \title{Prepare spatial transcriptomics data for PERCEPTIONx prediction}
 \usage{
 prepare_spatial(
@@ -19,8 +18,6 @@ prepare_spatial(
   rank_normalize = TRUE,
   seed = 42L
 )
-
-prepare_spatial_data(...)
 }
 \arguments{
 \item{expr}{Genes x spots expression matrix (counts, log-normalised values,

@@ -166,9 +166,3 @@ predict_bulk <- function(models, expr, ...) {
   }
   pred
 }
-
-# Backwards-compatible alias for the prototype name used before the
-# prepare_* family was unified.
-#' @rdname prepare_bulk
-#' @export
-prepare_bulk_data <- function(...) prepare_bulk(...)

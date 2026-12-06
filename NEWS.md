@@ -13,8 +13,7 @@
   the region aggregation.
 - The preparation functions now follow one naming family:
   `prepare_sc()`, `prepare_bulk()` and `prepare_spatial()`. `prepare_sc()` is
-  an explicit alias for the existing `prepare_data()`; the prototype names
-  `prepare_bulk_data()` and `prepare_spatial_data()` remain as aliases.
+  an explicit alias for the existing `prepare_data()`.
 - `read_10x()` reads a CellRanger output folder, a `.h5` file, or the three
   files passed explicitly, and returns the sparse genes x cells matrix that
   `preprocess_sc()` expects. The Shiny upload path now calls this function, so

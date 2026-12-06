@@ -2,7 +2,6 @@
 % Please edit documentation in R/bulk.R
 \name{prepare_bulk}
 \alias{prepare_bulk}
-\alias{prepare_bulk_data}
 \title{Prepare bulk expression for PERCEPTIONx prediction}
 \usage{
 prepare_bulk(
@@ -13,8 +12,6 @@ prepare_bulk(
   sample_ids = NULL,
   build_clone_counts = TRUE
 )
-
-prepare_bulk_data(...)
 }
 \arguments{
 \item{expr}{Numeric matrix, data.frame or data.table with genes as rows and

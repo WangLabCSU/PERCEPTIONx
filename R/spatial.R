@@ -447,9 +447,3 @@ predict_spatial <- function(
   )
   as.data.frame(pat)
 }
-
-# Backwards-compatible alias for the prototype name used before the
-# prepare_* family was unified.
-#' @rdname prepare_spatial
-#' @export
-prepare_spatial_data <- function(...) prepare_spatial(...)
