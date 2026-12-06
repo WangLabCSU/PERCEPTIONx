@@ -12,16 +12,16 @@ predict_bulk(models, expr, ...)
 \code{\link[=train_models]{train_models()}}).}
 
 \item{expr}{Bulk expression matrix (genes x samples) or an object returned
-by \code{\link[=prepare_bulk_data]{prepare_bulk_data()}}.}
+by \code{\link[=prepare_bulk]{prepare_bulk()}}.}
 
-\item{...}{Passed to \code{\link[=prepare_bulk_data]{prepare_bulk_data()}}
+\item{...}{Passed to \code{\link[=prepare_bulk]{prepare_bulk()}}
 when \code{expr} is a matrix.}
 }
 \value{
 A data.frame with samples as rows and drugs as columns.
 }
 \description{
-Thin wrapper around \code{\link[=prepare_bulk_data]{prepare_bulk_data()}} and
+Thin wrapper around \code{\link[=prepare_bulk]{prepare_bulk()}} and
 \code{\link[=predict_drugs]{predict_drugs()}}. Lower predicted viability
 means higher predicted sensitivity.
 }

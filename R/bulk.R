@@ -52,11 +52,11 @@
 #'
 #' @examples
 #' \dontrun{
-#' bulk <- prepare_bulk_data(tcga_expr) # genes x samples
+#' bulk <- prepare_bulk(tcga_expr) # genes x samples
 #' pred <- predict_bulk(models, bulk)
 #' }
 #' @export
-prepare_bulk_data <- function(
+prepare_bulk <- function(
   expr,
   gene_col = NULL,
   log_transform = c("auto", "none", "log1p"),
@@ -120,7 +120,7 @@ prepare_bulk_data <- function(
 
 #' Predict drug response for bulk samples
 #'
-#' Thin wrapper around \code{\link[=prepare_bulk_data]{prepare_bulk_data()}} and
+#' Thin wrapper around \code{\link[=prepare_bulk]{prepare_bulk()}} and
 #' \code{\link[=predict_drugs]{predict_drugs()}}. Lower predicted viability
 #' means higher predicted sensitivity.
 #'
@@ -128,8 +128,8 @@ prepare_bulk_data <- function(
 #'   \code{\link[=load_model]{load_model()}} or
 #'   \code{\link[=train_models]{train_models()}}).
 #' @param expr Bulk expression matrix (genes x samples) or an object returned
-#'   by \code{\link[=prepare_bulk_data]{prepare_bulk_data()}}.
-#' @param ... Passed to \code{\link[=prepare_bulk_data]{prepare_bulk_data()}}
+#'   by \code{\link[=prepare_bulk]{prepare_bulk()}}.
+#' @param ... Passed to \code{\link[=prepare_bulk]{prepare_bulk()}}
 #'   when \code{expr} is a matrix.
 #'
 #' @return A data.frame with samples as rows and drugs as columns.
@@ -143,7 +143,7 @@ predict_bulk <- function(models, expr, ...) {
   prepared <- if (is.list(expr) && !is.null(expr$clone_expression_rnorm)) {
     expr
   } else {
-    prepare_bulk_data(expr, ..., build_clone_counts = FALSE)
+    prepare_bulk(expr, ..., build_clone_counts = FALSE)
   }
 
   models <- .px_filter_models_by_coverage(
@@ -166,3 +166,9 @@ predict_bulk <- function(models, expr, ...) {
   }
   pred
 }
+
+# Backwards-compatible alias for the prototype name used before the
+# prepare_* family was unified.
+#' @rdname prepare_bulk
+#' @export
+prepare_bulk_data <- function(...) prepare_bulk(...)

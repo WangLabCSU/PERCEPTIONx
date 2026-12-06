@@ -15,7 +15,7 @@ predict_spatial(
 \item{models}{Named list of PERCEPTIONx models.}
 
 \item{prepared}{Output of
-\code{\link[=prepare_spatial_data]{prepare_spatial_data()}}.}
+\code{\link[=prepare_spatial]{prepare_spatial()}}.}
 
 \item{level}{One of \code{"spot"} (per-spot viability map), \code{"region"}
 (per-region viability) or \code{"sample"} (aggregate regions to a

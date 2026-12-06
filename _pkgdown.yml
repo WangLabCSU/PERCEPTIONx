@@ -59,9 +59,9 @@ reference:
   - title: Modality Extensions
     desc: Apply the same models to bulk and spatial transcriptomics.
     contents:
-      - prepare_bulk_data
+      - prepare_bulk
       - predict_bulk
-      - prepare_spatial_data
+      - prepare_spatial
       - predict_spatial
   - title: Evaluation
     contents:

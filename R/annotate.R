@@ -941,3 +941,9 @@ prepare_data <- function(
     label_source = label_source
   ))
 }
+
+# Backwards-compatible alias: prepare_data() is the single-cell/clone-level
+# entry point; the explicit name makes the modality family easier to discover.
+#' @rdname prepare_data
+#' @export
+prepare_sc <- prepare_data

@@ -25,9 +25,9 @@ spatial_fixture <- function() {
   list(expr = m, coords = xy)
 }
 
-test_that("prepare_spatial_data builds spot and region profiles", {
+test_that("prepare_spatial builds spot and region profiles", {
   fx <- spatial_fixture()
-  prep <- prepare_spatial_data(
+  prep <- prepare_spatial(
     fx$expr,
     coords = fx$coords,
     region_method = "grid",
@@ -43,7 +43,7 @@ test_that("prepare_spatial_data builds spot and region profiles", {
 
 test_that("predict_spatial returns spot, region and sample outputs", {
   fx <- spatial_fixture()
-  prep <- prepare_spatial_data(
+  prep <- prepare_spatial(
     fx$expr,
     coords = fx$coords,
     region_method = "kmeans",
@@ -72,7 +72,7 @@ test_that("tumour-content filtering removes low-content spots", {
   score <- stats::setNames(rep(1, ncol(fx$expr)), colnames(fx$expr))
   score[["s1"]] <- 0
 
-  prep <- prepare_spatial_data(
+  prep <- prepare_spatial(
     fx$expr,
     coords = fx$coords,
     tumor_score = score,
@@ -95,7 +95,7 @@ test_that("spatial adapter accepts a gene column and duplicate genes", {
     s3 = c(3, 5, 7),
     s4 = c(4, 6, 8)
   )
-  prep <- prepare_spatial_data(
+  prep <- prepare_spatial(
     dt,
     coords = xy,
     region_method = "none"
@@ -110,7 +110,7 @@ test_that("predict_spatial errors when no model covers the matrix", {
     nrow = 3,
     dimnames = list(c("x1", "x2", "x3"), paste0("s", 1:4))
   )
-  prep <- prepare_spatial_data(m, region_method = "none")
+  prep <- prepare_spatial(m, region_method = "none")
   expect_error(
     suppressWarnings(predict_spatial(
       fake_spatial_models(),

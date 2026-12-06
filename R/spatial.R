@@ -150,7 +150,7 @@
 #'
 #' @examples
 #' \dontrun{
-#' sp <- prepare_spatial_data(
+#' sp <- prepare_spatial(
 #'   expr = counts, coords = xy, tumor_score = cancer_abundance,
 #'   min_tumor_score = 0.2, region_method = "kmeans", n_regions = 10
 #' )
@@ -158,7 +158,7 @@
 #' sample_calls <- predict_spatial(models, sp, level = "sample")
 #' }
 #' @export
-prepare_spatial_data <- function(
+prepare_spatial <- function(
   expr,
   coords = NULL,
   spot_meta = NULL,
@@ -352,7 +352,7 @@ prepare_spatial_data <- function(
 #'
 #' @param models Named list of PERCEPTIONx models.
 #' @param prepared Output of
-#'   \code{\link[=prepare_spatial_data]{prepare_spatial_data()}}.
+#'   \code{\link[=prepare_spatial]{prepare_spatial()}}.
 #' @param level One of \code{"spot"} (per-spot viability map), \code{"region"}
 #'   (per-region viability) or \code{"sample"} (aggregate regions to a
 #'   sample-level call with \code{\link[=predict_patients]{predict_patients()}}).
@@ -447,3 +447,9 @@ predict_spatial <- function(
   )
   as.data.frame(pat)
 }
+
+# Backwards-compatible alias for the prototype name used before the
+# prepare_* family was unified.
+#' @rdname prepare_spatial
+#' @export
+prepare_spatial_data <- function(...) prepare_spatial(...)
