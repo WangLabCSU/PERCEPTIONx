@@ -33,6 +33,11 @@ DepMap.RDS
 # Test output directories
 test_pipeline_output/
 
+# Modality validation artifacts: generated outside the package
+dev/modality_validation_*.csv
+dev/validate_modality.R
+dev/validate_real_data.R
+
 # OS files
 .DS_Store
 Thumbs.db
